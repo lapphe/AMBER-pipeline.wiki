@@ -30,7 +30,8 @@ It’s a good idea to *validate the provided models on your videos* and determin
 <br>
 **To analyze all of your videos:** Find the models (they were moved to _AMBER-pipline/SimBA_AMBER_project/models_ during set up) and then enter the discrimination threshold and minimum bout length for analysis. Click “Run models”. <br>
 <br>
-### Congratulations, you now have maternal behavior annotations! <br>
+<br>
+Congratulations, you now have maternal behavior annotations! <br>
 SimBA provides several other tools for post-classification analysis and visualization that can be used with your data.
 
 
