@@ -25,7 +25,9 @@ The AMBER custom feature extraction script uses functions from the lsq-ellipse p
 # Download AMBER scripts
 1. The pose estimation models and scripts required for the AMBER pipeline can be found in this github repository and on our [OSF repository](https://osf.io/e3dyc/). You should download all scripts as a zip file or by cloning the repository. 
 `git clone https://github.com/lapphe/AMBER-pipeline.git`
-<br>[[github image]]
+<br>
+
+![git clone](https://user-images.githubusercontent.com/53009913/232092389-ed6e16f1-2a69-471a-be85-44564fe19e27.png)
 <br>
 <br>
 2. You will need to update the AMBER SimBA project config file to reflect the specific location of the project files on your computer. To do this, find the project_config.ini file located in AMBER-pipeline/SimBA_AMBER_project/project_folder/.
@@ -34,7 +36,8 @@ The AMBER custom feature extraction script uses functions from the lsq-ellipse p
 3. Double click to open the file in a text editor. The **project_path **(line 2) and **model_dir** (line 8) need to be updated to reflect the current location. 
 <br>
 For example, if the AMBER-pipeline folder is located on your Desktop, changing the path might look similar to the image below:
------insert picture of updated------ 
+![simba config path](https://user-images.githubusercontent.com/53009913/232092288-4cc3a09c-eaee-47fc-9d98-ea7846b53995.png)
+<br>
 <br>
 <br>
 4. The behavioral classifiers are large files and cannot be stored on github. Please download them from our [OSF repository](https://osf.io/e3dyc/). 
