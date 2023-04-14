@@ -20,7 +20,8 @@ _Before starting, make sure you have followed the installation instructions for 
 (don’t forget to actually tell SimBA to skip this!) <br>
 <br>
 7) **Extract features:** Use the customize AMBER feature extraction script for feature extraction. This script is located in AMBER-pipline/SimBA_AMBER_project/AMBER_feature_extraction/ amber_feature_extraction.py<br>
---INSERT EXTRACTION IMAGE
+![extract features](https://user-images.githubusercontent.com/53009913/232091989-cd38972c-6d97-4248-b5c8-2384bc7938e5.png)
+
 <br>
 _Note: This step can take a long time for long videos. The convex hull and back ellipse fitting calculations take a particularly long time, but are among the most important features for several behavioral classifiers.  We are working on updating the script to make the calculations faster._ <br.
 <br>
