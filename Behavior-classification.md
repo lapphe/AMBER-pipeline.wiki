@@ -14,7 +14,7 @@ _Before starting, make sure you have followed the installation instructions for 
 <br>
 4) **Import your joined pose estimation csv files** (found in the “AMBER_joined_pose_estimation” folder). <br>
 <br>
-5) **Set video parameters:** As described in the Video recording section, we used the know distance of the food hopper, which is positioned about halfway of the depth of the cage (see images below). As a side-view recording, distances calculated will not be accurate since the actual distance varies depending on the location of the animal in the cage. ,br>
+5) **Set video parameters:** As described in the Video recording section, we used the know distance of the food hopper, which is positioned about halfway of the depth of the cage (see images below). As a side-view recording, distances calculated will not be accurate since the actual distance varies depending on the location of the animal in the cage. <br>
 <br>
 6) **Outlier correction:** We recommend skipping outlier correction because this step relies on body-length distance across all frames to perform these calculations, which is influenced by the dramatic differences in body length when the dam is near the front versus back of the cage.
 (don’t forget to actually tell SimBA to skip this!) <br>
