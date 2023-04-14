@@ -26,7 +26,6 @@ The AMBER custom feature extraction script uses functions from the lsq-ellipse p
 1. The pose estimation models and scripts required for the AMBER pipeline can be found in this github repository and on our [OSF repository](https://osf.io/e3dyc/). You should download all scripts as a zip file or by cloning the repository. 
 `git clone https://github.com/lapphe/AMBER-pipeline.git`
 <br>
-
 ![git clone](https://user-images.githubusercontent.com/53009913/232092389-ed6e16f1-2a69-471a-be85-44564fe19e27.png)
 <br>
 <br>
@@ -41,6 +40,8 @@ For example, if the AMBER-pipeline folder is located on your Desktop, changing t
 <br>
 <br>
 4. The behavioral classifiers are large files and cannot be stored on github. Please download them from our [OSF repository](https://osf.io/e3dyc/). 
+<br>
+![OSF download](https://user-images.githubusercontent.com/53009913/232092764-26489639-10b0-4bd7-bdb3-40a6dc3e2346.png)
 <br>
 <br>
 5. Unzip/extract the behavior model files (e.g. using 7 zip)
