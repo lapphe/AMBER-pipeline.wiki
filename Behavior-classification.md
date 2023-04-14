@@ -26,13 +26,13 @@ _Note: This step can take a long time for long videos. The convex hull and back 
 <br>
 <br>
 8) **Run the machine models:**
-It’s a good idea to *validate the provided models on your videos* and determine a good discrimination threshold for each classifier before running the models on all of your videos. <br>
+It’s a good idea to [validate the provided models on your videos](https://github.com/sgoldenlab/simba/blob/master/docs/validation_tutorial.md) on your videos* and determine a good discrimination threshold for each classifier before running the models on all of your videos. <br>
 <br>
 **To analyze all of your videos:** Find the models (they were moved to _AMBER-pipline/SimBA_AMBER_project/models_ during set up) and then enter the discrimination threshold and minimum bout length for analysis. Click “Run models”. <br>
 <br>
 <br>
 Congratulations, you now have maternal behavior annotations! <br>
-SimBA provides several other tools for post-classification analysis and visualization that can be used with your data.
+SimBA provides several other tools for post-classification analysis and [visualizations](https://github.com/sgoldenlab/simba/blob/master/docs/visualizations_tutorial.md) that can be used with your data.
 
 
 
