@@ -8,7 +8,7 @@ _Before starting, make sure you have followed the installation instructions for 
 `conda activate simbaenv` <br>
 `simba` <br>
 <br>
-2) Load the SimBA_AMBER_project using the SimBA GUI. The project config file is found in _AMBER-pipeline/SimBA_AMBER_project/project_folder/project_config.ini_. From here, you can follow the SimBA user [guide for analyzing new videos](https://github.com/sgoldenlab/simba/blob/master/docs/Scenario2.md) found here. Below is a quick outline of the steps. <br>
+2) Load the SimBA_AMBER_project using the SimBA GUI. The project config file is found in _AMBER-pipeline/SimBA_AMBER_project/project_folder/project_config.ini_. From here, you can follow the SimBA user [guide for analyzing new videos](https://github.com/sgoldenlab/simba/blob/master/docs/Scenario2.md). Below is a quick outline of the steps. <br>
 <br>
 3) **Import your Videos** <br>
 <br>
