@@ -9,12 +9,14 @@ The AMBER_pose_estimation.py script will run your videos through all pose estima
 <br> 2) Activate your deeplabcut conda environment: <br> 
 ``conda activate DEEPLABCUT``
 <br>
-<br> 3) change your directory so you are in the AMBER-pipeline directory containing all the files downloaded when you cloned the AMBER repository using `cd /d path/to/directory` on windows
+<br> 3) Change your directory so you are in the AMBER-pipeline directory containing all the files downloaded when you cloned the AMBER repository using `cd /d path/to/directory` on windows
 <br> e.g. if the AMBER-pipeline folder is located on the desktop: `cd /d C:\Desktop\AMBER-pipeline`
 <br>
 <br> 4) Make sure all the videos you want to run are located in a single folder (anywhere on your computer). This script will run pose estimation steps on all the video files in the folder you give it. Make sure any videos you do not want run are moved to another location. Copy the address of the folder containing the videos to run. <br>
 _Note: in windows, you can copy the directory path by right-clicking on the folder name in the file explorer and selection “Copy address as text”. You can then paste it in the the command window_
-<br> SAVE IMAGE PATH HERE
+<br> 
+![copy path](https://user-images.githubusercontent.com/53009913/232093075-7d0779aa-ef3a-4a85-b484-19c882d1d969.png)
+<br>
 <br>
 <br> 5) To run pose estimation, you will enter “python”, the script name,  followed by the path to the directory where your videos are location.
 <br> e.g. `python AMBER_pose_estimation.py C:\Desktop\hannah_test_short`
