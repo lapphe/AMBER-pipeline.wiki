@@ -1,5 +1,3 @@
-# AMBER pose estimation
-
 The AMBER_pose_estimation.py script will run your videos through all pose estimation and post-pose estimation steps require to prepare files for use in SimBA. 
 
 
