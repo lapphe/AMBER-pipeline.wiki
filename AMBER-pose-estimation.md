@@ -13,7 +13,8 @@ The AMBER_pose_estimation.py script will run your videos through all pose estima
 <br> 4) Make sure all the videos you want to run are located in a single folder (anywhere on your computer). This script will run pose estimation steps on all the video files in the folder you give it. Make sure any videos you do not want run are moved to another location. Copy the address of the folder containing the videos to run. <br>
 _Note: in windows, you can copy the directory path by right-clicking on the folder name in the file explorer and selection “Copy address as text”. You can then paste it in the the command window_
 <br> 
-![copy path](https://user-images.githubusercontent.com/53009913/232093075-7d0779aa-ef3a-4a85-b484-19c882d1d969.png)
+![copy path small](https://user-images.githubusercontent.com/53009913/232096128-d03b4a71-11d8-4c5f-a44f-d451acc60ccb.png)
+
 <br>
 <br>
 <br> 5) To run pose estimation, you will enter “python”, the script name,  followed by the path to the directory where your videos are location.
