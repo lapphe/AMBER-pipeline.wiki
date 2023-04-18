@@ -6,7 +6,7 @@ Please follow the instructions for installing deeplabcut provided on their [inst
 We recommend testing new installations using the deeplabcut [test script.](https://www.youtube.com/watch?v=IOWtKn3l33s&themeRefresh=1)
 ***
 # SimBA
-Behavioral classifiers were generated using SimBA version 1.31.2, have been successfully testing in SimBA 1.55.6, and should work with newer versions as well. Please follow the [SimBA installation guide.](https://github.com/sgoldenlab/simba/blob/master/docs/installation.md)
+Behavioral classifiers were generated using SimBA version 1.31.2, have been successfully tested in SimBA 1.55.6, and should work with newer versions as well. Please follow the [SimBA installation guide.](https://github.com/sgoldenlab/simba/blob/master/docs/installation.md)
  <br> 
       _Note: with SimBA version 1.55.6, please also run_
        `pip install numba==0.52.0`
