@@ -1,5 +1,5 @@
 # Video recording and processing
-The higher the quality of your video recordings, the better the pose estimation and behavioral classification will be. That said, video recordings where the pups are visible for part of the video and the resolution is high enough to visually identify pups should be good enough. On the other hand , this analysis pipeline can't perform magic, so it will not be able to track dams or pups (or extract behavior) when they are occluded. Some tips for setting up videos to give yourself the best chance of getting high-quality videos for use in AMBER are below. 
+The higher the quality of your video recordings, the better the pose estimation and behavioral classification will be. That said, video recordings where the pups are visible for part of the video and the resolution is high enough to visually identify pups should be good enough. On the other hand, this analysis pipeline can't perform magic, so it will not be able to track dams or pups (or extract behavior) when they are occluded. Some tips for setting up videos to give yourself the best chance of getting high-quality videos for use in AMBER are below. 
 <br> <br>
 -->When possible, video recordings should be from side-view from the long end of the cage closest to the nest. <br> <br>
 -->Set up the cameras so that the majority of the frame is of the inside of the cage rather than the area outside of the cage. 
@@ -18,4 +18,4 @@ The higher the quality of your video recordings, the better the pose estimation 
 ***
 
 ### Video preprocessing
-Preprocessing videos prior to analysis can be used to change recording resolution, crop videos, down sample frame rate, and convert videos to grey scale after recording. SimBA provide an easy-to-use interface for [video preprocessing.](https://github.com/sgoldenlab/simba/blob/master/docs/tutorial_process_videos.md)
+Preprocessing videos prior to analysis can be used to change recording resolution, crop videos, down sample frame rate, and convert videos to grey scale after recording. SimBA provides an easy-to-use interface for [video preprocessing.](https://github.com/sgoldenlab/simba/blob/master/docs/tutorial_process_videos.md)
