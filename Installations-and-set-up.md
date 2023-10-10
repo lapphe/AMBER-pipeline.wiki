@@ -36,8 +36,7 @@ For example, if the AMBER-pipeline folder is located on your Desktop, changing t
 
 ![simba config small](https://user-images.githubusercontent.com/53009913/232550858-fe426eba-d5cf-428c-bc09-418431817cfe.png)
 
-3. The behavioral classifiers are large files and cannot be stored on github. Please download them from our [OSF repository](https://osf.io/e3dyc/). 
-<br> 
+3. The behavioral classifiers are large files and cannot be stored on github. Please download them from our [OSF repository](https://osf.io/e3dyc/). <br> 
 ![OSF download small](https://user-images.githubusercontent.com/53009913/232550321-32c23eca-334e-4c9e-a762-39e07590a962.png)
 
 4. Unzip/extract the behavior model files (e.g. using 7 zip)
