@@ -12,13 +12,13 @@ Behavioral classifiers were generated using SimBA version 1.31.2, have been succ
        `pip install numba==0.52.0`
        _after SimBA installation_
 <br>
-### Install the lsq-ellipse package
-The AMBER custom feature extraction script uses functions from the lsq-ellipse package. This package is not automatically added during SimBA installation, so it needs to be installed separately in the SimBA environment. 
+### Install the circle-fit package
+The AMBER custom feature extraction script uses a functions from the circle-fit package. This package is not automatically added during SimBA installation, so it needs to be installed separately in the SimBA environment. 
 <br> To do this, activate the SimBA anaconda environment <br>
     e.g. `conda activate simbaenv`
    <br>
-    Then install the lsq-ellipse package: 
-   <br> `pip install lsq-ellipse`
+    Then install the circle-fit package: 
+   <br> `pip install circle-fit`
 
 ***
 
