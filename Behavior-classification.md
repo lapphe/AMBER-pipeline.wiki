@@ -1,5 +1,5 @@
 # Behavior classification in SimBA
-_Before starting, make sure you have followed the installation instructions for downloading the behavior classifiers from OSF, installing the lsq-ellipse package, and installing numba._ <br>
+_Before starting, make sure you have followed the installation instructions for downloading the behavior classifiers from OSF, installing the circle-fit package, and installing numba._ <br>
 Behavior descriptions can be found on the [behavior annotations information](https://github.com/lapphe/AMBER-pipeline/wiki/Behavior-annotation-information) page.
 
 ### Open the AMBER SimBA project folder
